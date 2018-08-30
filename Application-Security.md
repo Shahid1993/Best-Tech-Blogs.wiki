@@ -26,3 +26,11 @@ username[$gt]=&password[$gt]= <br><br>
 **you will get:**<br><br>
 `request.body = {username: {'$gt': ''}, password: {"$gt": ""}};` <br> <br>
 [mongodb_injection_nodejs.txt](https://gist.github.com/mchow01/49f8979829f1c488d922) : MongoDB Request Injection Attack in Node.js + Express Web Applications <br>
+
+12. [masterkey](https://www.npmjs.com/package/masterkey) : Safeguard your secrets in Azure Key Vault and have a better secret management workflow. <br>
+
+13. [cipherscan](https://github.com/mozilla/cipherscan) : A very simple way to find out which SSL ciphersuites are supported by a target. <br>
+
+14. [SSL Labs](https://www.ssllabs.com/index.html) : SSL Labs is a collection of documents, tools and thoughts related to SSL. It's an attempt to better understand how SSL is deployed, and an attempt to make it better.<br>
+
+15. 
