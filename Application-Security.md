@@ -33,4 +33,9 @@ username[$gt]=&password[$gt]= <br><br>
 
 14. [SSL Labs](https://www.ssllabs.com/index.html) : SSL Labs is a collection of documents, tools and thoughts related to SSL. It's an attempt to better understand how SSL is deployed, and an attempt to make it better.<br>
 
-15. 
+15. [snyk](https://snyk.io/) : A developer-first solution that automates finding & fixing vulnerabilities in your dependencies <br>
+
+
+16. [Web Application Security Testing Cheat Sheet](https://www.owasp.org/index.php/Web_Application_Security_Testing_Cheat_Sheet) : This cheat sheet provides a checklist of tasks to be performed during blackbox security testing of a web application. <br>
+
+17. 
