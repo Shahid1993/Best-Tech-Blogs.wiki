@@ -73,4 +73,11 @@ Browser-based, penetration testing toolkit for in-house security teams and devel
 
 22. [What is SSL/TLS? (And why it’s time to upgrade to TLS 1.3)](https://www.csoonline.com/article/3246212/encryption/what-is-ssl-tls-and-why-its-time-to-upgrade.html) <br>
 
-23. 
+23. [express-session vs cookie-session](https://stackoverflow.com/questions/23566555/whats-difference-with-express-session-and-cookie-session)<br>
+`express-session` stores the session identifier in the cookie while the actual session data resides in backend session store like `connect-redis`, where as `cookie-session` allows you to store the session data in a cookie (client-side). <br>
+
+From the documentation of `cookie-session`: <br>
+
+>A user session can be stored in two main ways with cookies: on the server or on the client. This module stores the session data on the client within a cookie, while a module like express-session stores only a session identifier on the client within a cookie and stores the session data on the server, typically in a database. <br>
+
+The main advantage of using `cookie-session` is when you have a clustered `node.js` app, then you don't have to rely on sharing session data between forked processes.
