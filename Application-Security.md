@@ -19,13 +19,9 @@
 
 10. [hpp](https://github.com/analog-nico/hpp) : Express middleware to protect against HTTP Parameter Pollution attacks <br>
 
-11. [Hacking NodeJS and MongoDB](https://blog.websecurify.com/2014/08/hacking-nodejs-and-mongodb.html) <br>
- <br>
-**POST** `http://target/` **HTTP/1.1** <br>
+11. [Hacking NodeJS and MongoDB](https://blog.websecurify.com/2014/08/hacking-nodejs-and-mongodb.html) <br><br>
+**POST `http://target/` HTTP/1.1**<br>
 Content-Type: `application/x-www-form-urlencoded`  <br>
- <br>
-username[$gt]=&password[$gt]= <br>
-
-you will get:
-
+username[$gt]=&password[$gt]= <br><br>
+**you will get:**<br><br>
 `request.body = {username: {'$gt': ''}, password: {"$gt": ""}};`
