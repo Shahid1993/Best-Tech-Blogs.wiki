@@ -60,4 +60,17 @@ Timer should follow these rules(`repeat` stands for both `repeat` and `after`):
 * Node.js 4.x, 5.x and 6.x:
   - Real interval includes double duration of callback.
 * Node.js 0.10.x and 0.12.x
-  - Real interval includes the duration of callback.
+  - Real interval includes the duration of callback. <br>
+
+18. [secapps.com](https://secapps.com/suite) : **Discover, Report & Remediate Security Vulnerabilities At Scale** 
+Browser-based, penetration testing toolkit for in-house security teams and developers. <br>
+
+19.[eval() isn’t evil, just misunderstood](https://humanwhocodes.com/blog/2013/06/25/eval-isnt-evil-just-misunderstood/) <br>
+
+20.Use either [JSLint](http://www.jslint.com/), [JSHint](http://jshint.com/) or [ESLint](https://github.com/eslint/eslint). Static code analysis can catch a lot of potential problems with your code early on. <br>
+
+21. [TestPyramid](https://martinfowler.com/bliki/TestPyramid.html) <br>
+
+22. [What is SSL/TLS? (And why it’s time to upgrade to TLS 1.3)](https://www.csoonline.com/article/3246212/encryption/what-is-ssl-tls-and-why-its-time-to-upgrade.html) <br>
+
+23. 
