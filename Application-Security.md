@@ -38,4 +38,26 @@ username[$gt]=&password[$gt]= <br><br>
 
 16. [Web Application Security Testing Cheat Sheet](https://www.owasp.org/index.php/Web_Application_Security_Testing_Cheat_Sheet) : This cheat sheet provides a checklist of tasks to be performed during blackbox security testing of a web application. <br>
 
-17. 
+17. [setInterval/setTimeout interval should not include duration of callback](https://github.com/nodejs/node/issues/7554) <br>
+JavaScript timer is not 100% accurate. However, it should be logically accurate, which is important and necessary, especially for the IoT applications.
+
+setInterval/setTimeout is defined in ../lib/timer.js as:
+```javascript
+exports.setTimeout = function(callback, after) {
+...
+exports.setInterval = function(callback, repeat) {
+...
+```
+
+
+Timer should follow these rules(`repeat` stands for both `repeat` and `after`):
+* If all the callbacks in a timer list can be executed within `repeat`, the real interval should be `repeat`.
+* If all the callbacks in a timer list executed longer than `repeat`, the real interval should be the real execute time (given other event almost takes little time to execute).
+* The above logic should work for timers with different `repeat`.
+
+**When using setInterval, the real interval is not as expected.**
+
+* Node.js 4.x, 5.x and 6.x:
+  - Real interval includes double duration of callback.
+* Node.js 0.10.x and 0.12.x
+  - Real interval includes the duration of callback.
