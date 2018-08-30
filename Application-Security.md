@@ -80,4 +80,20 @@ From the documentation of `cookie-session`: <br>
 
 >A user session can be stored in two main ways with cookies: on the server or on the client. This module stores the session data on the client within a cookie, while a module like express-session stores only a session identifier on the client within a cookie and stores the session data on the server, typically in a database. <br>
 
-The main advantage of using `cookie-session` is when you have a clustered `node.js` app, then you don't have to rely on sharing session data between forked processes.
+The main advantage of using `cookie-session` is when you have a clustered `node.js` app, then you don't have to rely on sharing session data between forked processes. <br>
+
+24. [Configuring a Content-Security-Policy for use with WebSockets](https://outlandish.com/blog/configure-content-security-policy-with-websockets-and-express/)
+
+```javascript
+var hostname = 'domain.com';
+ 
+app.use(helmet.contentSecurityPolicy({
+    connectSrc: [
+        "'self'",
+        "ws://" + hostname
+    ]
+}));
+``` <br>
+
+25. 
+
