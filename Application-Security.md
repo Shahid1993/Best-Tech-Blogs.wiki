@@ -1,14 +1,21 @@
 1. [Node.js Security Checklist](https://blog.risingstack.com/node-js-security-checklist/) <br>
-2. [Production Best Practices: Security](https://expressjs.com/en/advanced/best-practice-security.html) <br>
-3. [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) : A collection of various awesome lists for hackers, pentesters and security researchers<br>
-4. [awesome-appsec](https://github.com/paragonie/awesome-appsec) : A curated list of resources for learning about application security <br>
-5. [Discover, Report & Remediate Security Vulnerabilities At Scale](https://secapps.com/suite) <br>
-6. [awesome-security-checklist](https://github.com/mostafahussein/awesome-security-checklist) : If you're launching a new application and have security in mind, this is a good starting point <br>
-7. [Defenders think in lists. Attackers think in graphs. As long as this is true, attackers win.](https://blogs.technet.microsoft.com/johnla/2015/04/26/defenders-think-in-lists-attackers-think-in-graphs-as-long-as-this-is-true-attackers-win/) <br>
-8. [A Gentle Introduction to Application Security](https://paragonie.com/blog/2015/08/gentle-introduction-application-security) <br>
-9. [Migrating from SSL and Early TLS](https://www.pcisecuritystandards.org/documents/Migrating_from_SSL_Early_TLS_Information%20Supplement_v1.pdf) <br> Add this to the https options object: 
-`secureOptions: require('constants').SSL_OP_NO_TLSv1` <br>
 
+2. [Production Best Practices: Security](https://expressjs.com/en/advanced/best-practice-security.html) <br>
+
+3. [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) : A collection of various awesome lists for hackers, pentesters and security researchers<br>
+
+4. [awesome-appsec](https://github.com/paragonie/awesome-appsec) : A curated list of resources for learning about application security <br>
+
+5. [Discover, Report & Remediate Security Vulnerabilities At Scale](https://secapps.com/suite) <br>
+
+6. [awesome-security-checklist](https://github.com/mostafahussein/awesome-security-checklist) : If you're launching a new application and have security in mind, this is a good starting point <br>
+
+7. [Defenders think in lists. Attackers think in graphs. As long as this is true, attackers win.](https://blogs.technet.microsoft.com/johnla/2015/04/26/defenders-think-in-lists-attackers-think-in-graphs-as-long-as-this-is-true-attackers-win/) <br>
+
+8. [A Gentle Introduction to Application Security](https://paragonie.com/blog/2015/08/gentle-introduction-application-security) <br>
+
+9. [Migrating from SSL and Early TLS](https://www.pcisecuritystandards.org/documents/Migrating_from_SSL_Early_TLS_Information%20Supplement_v1.pdf) <br> Add this to the https options object: <br>
+`secureOptions: require('constants').SSL_OP_NO_TLSv1` <br>
 
 10. [hpp](https://github.com/analog-nico/hpp) : Express middleware to protect against HTTP Parameter Pollution attacks <br>
 11. 
