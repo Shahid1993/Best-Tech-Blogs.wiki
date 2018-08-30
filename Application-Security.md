@@ -6,6 +6,8 @@
 6. [awesome-security-checklist](https://github.com/mostafahussein/awesome-security-checklist) : If you're launching a new application and have security in mind, this is a good starting point <br>
 7. [Defenders think in lists. Attackers think in graphs. As long as this is true, attackers win.](https://blogs.technet.microsoft.com/johnla/2015/04/26/defenders-think-in-lists-attackers-think-in-graphs-as-long-as-this-is-true-attackers-win/) <br>
 8. [A Gentle Introduction to Application Security](https://paragonie.com/blog/2015/08/gentle-introduction-application-security) <br>
-9. [Migrating from SSL and Early TLS](https://www.pcisecuritystandards.org/documents/Migrating_from_SSL_Early_TLS_Information%20Supplement_v1.pdf) <br>
+9. [Migrating from SSL and Early TLS](https://www.pcisecuritystandards.org/documents/Migrating_from_SSL_Early_TLS_Information%20Supplement_v1.pdf) <br> `adding this to the https options object:
+
+secureOptions: require('constants').SSL_OP_NO_TLSv1`
 10. [hpp](https://github.com/analog-nico/hpp) : Express middleware to protect against HTTP Parameter Pollution attacks <br>
 11. 
