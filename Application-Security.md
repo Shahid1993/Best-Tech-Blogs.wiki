@@ -100,5 +100,5 @@ app.use(helmet.contentSecurityPolicy({
 
 26. [AWS Vulnerabilities and the Attacker’s Perspective] : (https://rhinosecuritylabs.com/cloud-security/aws-security-vulnerabilities-perspective/) - AWS Security Vulnerabilities and Configurations
 
-27. 
+27. [Helmet](https://helmetjs.github.io/docs/) : Helmet is a collection of 12 middleware to help set some security headers.
 
