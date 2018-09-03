@@ -106,3 +106,39 @@ app.use(helmet.contentSecurityPolicy({
 
 29. [Abusing JSONP with Rosetta Flash](https://miki.it/blog/2014/7/8/abusing-jsonp-with-rosetta-flash/)
 
+30. [How does SSL/TLS work?](https://security.stackexchange.com/questions/20803/how-does-ssl-tls-work)
+
+31. [express-limiter](https://www.npmjs.com/package/express-limiter#examples) : Rate limiting middleware for Express applications built on redis
+```javascript
+var limiter = require('express-limiter')(app, client);
+
+limiter({
+  path: '/login',
+  method: 'post',
+  lookup: ['connection.remoteAddress'],
+
+  // 'total' requests in 'expire' milliseconds  
+  total: config.rate_limiter_total,
+  expire: config.rate_limiter_expire,
+  /*total: 50,
+  expire: 30 * 60 * 1000,*/
+  onRateLimited: function (req, res, next) {
+    req.limiterMessage = 'Rate limit exceeded';
+    req.limiterStatus = 429;
+    next()
+  }
+})
+
+
+app.post('/login', function (httpReq, httpRes) {
+ if(httpReq.limiterStatus == 429)
+ {
+     httpRes.json({code:429,status:'ERROR_LOGIN_RATE_LIMIT_EXCEEDED'});
+     return;
+ }
+...
+
+```
+
+
+
