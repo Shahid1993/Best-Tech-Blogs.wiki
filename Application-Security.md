@@ -104,3 +104,5 @@ app.use(helmet.contentSecurityPolicy({
 
 28. [International Journal of PoC || GTFO issues](https://openwall.info/wiki/people/solar/pocorgtfo)
 
+29. [Abusing JSONP with Rosetta Flash](https://miki.it/blog/2014/7/8/abusing-jsonp-with-rosetta-flash/)
+
