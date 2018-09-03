@@ -102,3 +102,5 @@ app.use(helmet.contentSecurityPolicy({
 
 27. [Helmet](https://helmetjs.github.io/docs/) : Helmet is a collection of 12 middleware to help set some security headers.
 
+28. [International Journal of PoC || GTFO issues](https://openwall.info/wiki/people/solar/pocorgtfo)
+
