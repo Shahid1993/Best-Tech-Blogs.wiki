@@ -222,6 +222,10 @@ var xsrfCookieToken = function(req, res, next) {
 /** To Protect against CSRF Attacks - END */
 ```
 
+35. [Using Snyk, NSP and Retire.JS to Identify and Fix Vulnerable Dependencies in your Node.js Applications](https://developers.redhat.com/blog/2017/04/12/using-snyk-nsp-and-retire-js-to-identify-and-fix-vulnerable-dependencies-in-your-node-js-applications/)
+
+36. 
+
 
 
 
