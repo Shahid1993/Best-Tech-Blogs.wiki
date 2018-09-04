@@ -187,6 +187,41 @@ app.use(function(req, res, next) {
 4. Using AngularJS $http library for XHR requests
  *    No changes here...
 
+```javascript
+/** To Protect against CSRF Attacks - START */
+
+csrf= require("csurf");
+cookieParser = require('cookie-parser');
+app.use(cookieParser());
+
+var csrfValue = function(req) {
+  var token = (req.body && req.body._csrf)
+    || (req.query && req.query._csrf)
+    || (req.headers['x-csrf-token'])
+    || (req.headers['x-xsrf-token']);
+  return token;
+};
+
+/** CSRF Middleware for all apis */
+/*app.use(csrf({value: csrfValue}));
+
+app.use(function(req, res, next) {
+  res.cookie('XSRF-TOKEN', req.csrfToken());
+  next();
+});*/
+
+/** CSRF Middleware for apis where 'csrfProtection' & 'xsrfCookieToken' 
+  are passed as middleware functions */
+
+var csrfProtection = csrf({value: csrfValue});
+var xsrfCookieToken = function(req, res, next) {
+  res.cookie('XSRF-TOKEN', req.csrfToken());
+  next();
+};
+
+/** To Protect against CSRF Attacks - END */
+```
+
 
 
 
