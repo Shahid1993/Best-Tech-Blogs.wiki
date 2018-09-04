@@ -140,5 +140,9 @@ app.post('/login', function (httpReq, httpRes) {
 
 ```
 
+32. [hpp](https://github.com/analog-nico/hpp) : Express middleware to protect against **HTTP Parameter Pollution** attacks
+
+33. [understanding-csrf](https://github.com/pillarjs/understanding-csrf) : What are CSRF tokens and how do they work?
+
 
 
