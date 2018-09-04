@@ -13,4 +13,8 @@
 
 6. [cookie-session](https://www.npmjs.com/package/cookie-session) : Simple cookie-based session middleware.
 
-7. 
+7. [masterkey](https://www.npmjs.com/package/masterkey) : To safeguard your secrets in Azure Key Vault and have a better secret management workflow.
+
+8. [rate-limiter-flexible](https://www.npmjs.com/package/rate-limiter-flexible) : limits number of actions by key and protects from DDoS and brute force attacks at any scale.
+
+9. [express-session](https://www.npmjs.com/package/express-session)
