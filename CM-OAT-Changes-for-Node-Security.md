@@ -90,7 +90,7 @@ app.use(helmet.referrerPolicy());
 app.use(function (req, res, next) { 
     res.setHeader("Access-Control-Allow-Methods", "POST, PUT, OPTIONS, DELETE, GET");      
     res.header("Access-Control-Allow-Headers", "Origin, X-Requested-With, Content-Type, Accept");  
-    res.header("Feature-Policy", "geolocation none;midi none;notifications none;push none;sync-xhr none;microphone none;camera none;magnetometer none;gyroscope none;speaker self;vibrate none;fullscreen self;payment none;");
+    res.header("Feature-Policy", "geolocation self;midi self;notifications self;push self;sync-xhr self;microphone self;camera self;magnetometer self;gyroscope self;speaker self;vibrate self;fullscreen self;payment self;");
     next();
 });
 
