@@ -224,7 +224,21 @@ var xsrfCookieToken = function(req, res, next) {
 
 35. [Using Snyk, NSP and Retire.JS to Identify and Fix Vulnerable Dependencies in your Node.js Applications](https://developers.redhat.com/blog/2017/04/12/using-snyk-nsp-and-retire-js-to-identify-and-fix-vulnerable-dependencies-in-your-node-js-applications/)
 
-36. 
+36. **[Feature Policy Header](https://scotthelme.co.uk/a-new-security-header-feature-policy/) :**
+Features that you could restrict:
+* geolocation
+* midi
+* notifications
+* push
+* sync-xhr
+* microphone
+* camera
+* magnetometer
+* gyroscope
+* speaker
+* vibrate
+* fullscreen
+* payment (PaymentRequest)
 
 
 
