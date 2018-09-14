@@ -1,4 +1,4 @@
-1. **Node Modules Used**
+**1. Node Modules Used :**
 ```javascript
 helmet = require('helmet');
 uuid = require('uuid');
@@ -7,7 +7,7 @@ csrf= require("csurf");
 hpp = require('hpp');
 ```
 
-2. 
+**2. Helmet :**
 ```javascript
 /** Security Patch - Shahid */
 app.use(helmet());
@@ -83,7 +83,10 @@ app.use(helmet.noCache());
 
 // Sets "Referrer-Policy: no-referrer".
 app.use(helmet.referrerPolicy());
+```
 
+**3. Access Restriction :**
+```javascript
 app.use(function (req, res, next) { 
     res.setHeader("Access-Control-Allow-Methods", "POST, PUT, OPTIONS, DELETE, GET");      
     res.header("Access-Control-Allow-Headers", "Origin, X-Requested-With, Content-Type, Accept");  
@@ -111,7 +114,10 @@ app.all(['/var/*','/etc/*','/bin/*','/boot/*','/dev/*','/home/*','/lib/*','/lib6
   });
 
 });
+```
 
+**4. Secure Session Management :**
+```javascript
 app.set('trust proxy', 1) // trust first proxy
 app.use(session({
     genid: function(req) {
@@ -128,13 +134,13 @@ app.use(session({
 }));
 ```
 
-3. 
+**5. Protection against HTTP Parameter Pollution attacks :**
 ```javascript
 /** To protect against HTTP Parameter Pollution attacks - Shahid**/
 app.use(hpp()); 
 ```
 
-4. 
+**6. Rate Limiter :**
 ```javascript
 /** Rate Limiter - Shahid**/
 
@@ -174,7 +180,7 @@ app.post('/login', function (httpReq, httpRes) {
     }
 ...
 ```
-5. 
+**7. Protection against CSRF Attacks :**
 ```javascript
 /** To Protect against CSRF Attacks - START  - Shahid **/
 
