@@ -43,4 +43,21 @@ app.config(function(IdleProvider, KeepaliveProvider) {
 	}]);
 ```
 
-**3.  
+**3. Multilingual Translator :**
+ * Angular Module used : pascalprecht.translate
+
+```javascript
+> Inside run() function
+
+	$translate.use($rootScope.language);
+
+>
+	app.config(function($translateProvider) {
+	    $translateProvider.useStaticFilesLoader({
+	        prefix: '../resources/lang/locale-',
+	        suffix: '.json'
+	    });
+	    //	$translateProvider.preferredLanguage('en');
+	    $translateProvider.useSanitizeValueStrategy('escape');
+	});
+``` 
