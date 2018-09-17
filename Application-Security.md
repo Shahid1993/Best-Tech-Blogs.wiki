@@ -244,6 +244,7 @@ Features that you could restrict:
 
 37. [Set up Feature-Policy, Referrer-Policy and Content Security Policy headers in Nginx](https://fearby.com/article/set-up-feature-policy-referrer-policy-and-content-security-policy-headers-in-nginx/)
 
+38. [The 8 HTTP Security Headers Best Practices](https://www.globaldots.com/8-http-security-headers-best-practices/)
 
 
 
