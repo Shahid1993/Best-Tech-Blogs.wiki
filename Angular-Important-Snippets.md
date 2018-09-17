@@ -1,0 +1,46 @@
+**1. Idle Timeout :**
+ * Angular Module used : [ngIdle](https://www.npmjs.com/package/ng-idle)
+
+```javascript
+> Inside run() function
+
+	Idle.watch();
+	$rootScope.$on('IdleStart', function() {});
+	$rootScope.$on('IdleTimeout', function() {
+	    /*$window.location.href = '/logout'; */
+	    $rootScope.logout();
+	});
+
+>
+app.config(function(IdleProvider, KeepaliveProvider) {
+    IdleProvider.idle(3600); // 60 min
+    IdleProvider.interrupt('mousemove keydown DOMMouseScroll mousewheel mousedown');
+    //IdleProvider.idle(10*60); // 15 min
+    IdleProvider.timeout(3);
+    //KeepaliveProvider.interval(600); // heartbeat every 10 min
+    //KeepaliveProvider.http('/api/heartbeat'); // URL that makes sure session is alive
+    KeepaliveProvider.interval(300); // heartbeat every 5 min
+    KeepaliveProvider.http('/keepalive');
+});
+```
+
+**2.  HTTP Response Interceptor :**
+```javascript
+	app.factory('authHttpResponseInterceptor', ['$q', '$location', function($q, $location) {
+	    return {
+	        responseError: function(rejection) {
+	            if (rejection.status === 401) {
+	                console.log("Response Error 401", rejection);
+	                location.href = '/login';
+	            }
+	            return $q.reject(rejection);
+	        }
+	    }
+	}])
+
+	app.config(['$httpProvider', function($httpProvider) {
+	    $httpProvider.interceptors.push('authHttpResponseInterceptor');
+	}]);
+```
+
+**3.  
