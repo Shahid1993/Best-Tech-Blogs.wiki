@@ -10,9 +10,9 @@
 10. [Automated Text Classification Using Machine Learning](https://towardsdatascience.com/automated-text-classification-using-machine-learning-3df4f4f9570b)
 11. [Stanford CoreNLP – Natural language software](https://stanfordnlp.github.io/CoreNLP/)
 12. [ScienceBeam - using computer vision to extract PDF data](https://elifesciences.org/labs/5b56aff6/sciencebeam-using-computer-vision-to-extract-pdf-data)
-13. []()
-14. []()
-15. []()
+13. [Unsupervised automatic tagging algorithms?](https://stackoverflow.com/questions/15377290/unsupervised-automatic-tagging-algorithms)
+14. [HazyResearch](https://github.com/HazyResearch) : We are a CS research group led by Prof. Chris Ré.
+15. [An Introduction to WEKA - Machine Learning in Java](https://dzone.com/articles/introduction-weka)
 16. []()
 17. []()
 18. []()
