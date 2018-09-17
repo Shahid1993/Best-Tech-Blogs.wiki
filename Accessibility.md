@@ -1,2 +1,2 @@
 1. [WEB ACCESSIBILITY: WEB STANDARDS AND REGULATORY COMPLIANCE](http://jimthatcher.com/book2/chapter12.html)
-2. []()
+2. [How to Create Accessible PDFs](https://www.learningsolutionsmag.com/articles/2572/how-to-create-accessible-pdfs)
