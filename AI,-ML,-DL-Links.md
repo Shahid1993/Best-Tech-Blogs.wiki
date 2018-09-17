@@ -9,7 +9,7 @@
 9. [Getting Started with Machine Learning](https://www.javacodegeeks.com/2014/12/getting-started-with-machine-learning.html#)
 10. [Automated Text Classification Using Machine Learning](https://towardsdatascience.com/automated-text-classification-using-machine-learning-3df4f4f9570b)
 11. [Stanford CoreNLP – Natural language software](https://stanfordnlp.github.io/CoreNLP/)
-12. []()
+12. [ScienceBeam - using computer vision to extract PDF data](https://elifesciences.org/labs/5b56aff6/sciencebeam-using-computer-vision-to-extract-pdf-data)
 13. []()
 14. []()
 15. []()
