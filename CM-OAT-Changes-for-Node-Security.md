@@ -129,7 +129,8 @@ app.use(session({
     saveUninitialized: true,
     cookie: {
         httpOnly: true,
-        secure: true 
+        secure: true,
+        sameSite: true
     }
 }));
 ```
