@@ -242,6 +242,8 @@ Features that you could restrict:
 * fullscreen
 * payment (PaymentRequest)
 
+37. [Set up Feature-Policy, Referrer-Policy and Content Security Policy headers in Nginx](https://fearby.com/article/set-up-feature-policy-referrer-policy-and-content-security-policy-headers-in-nginx/)
+
 
 
 
