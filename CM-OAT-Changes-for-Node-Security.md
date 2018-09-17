@@ -214,3 +214,8 @@ var xsrfCookieToken = function(req, res, next) {
 
 /** To Protect against CSRF Attacks - END */
 ```
+
+**8. Files Changed :**
+* server.js
+* config.json
+* package.json
