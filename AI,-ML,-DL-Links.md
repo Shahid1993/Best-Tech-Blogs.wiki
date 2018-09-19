@@ -13,8 +13,8 @@
 13. [Unsupervised automatic tagging algorithms?](https://stackoverflow.com/questions/15377290/unsupervised-automatic-tagging-algorithms)
 14. [HazyResearch](https://github.com/HazyResearch) : We are a CS research group led by Prof. Chris Ré.
 15. [An Introduction to WEKA - Machine Learning in Java](https://dzone.com/articles/introduction-weka)
-16. []()
-17. []()
-18. []()
-19. []()
+16. [Kaggle](https://www.kaggle.com/)
+17. [MOOC](http://mooc.org/)
+18. [edX](https://www.edx.org/professional-certificate)
+19. [CodeAcademy](https://www.codecademy.com/)
 20. []()
