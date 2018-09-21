@@ -1,4 +1,4 @@
-* **Closing a process running on a particular port :**
+* **[Closing a process running on a particular port :](https://superuser.com/questions/127863/manually-closing-a-port-from-commandline)**
 ```
 sudo netstat -ap | grep :<port_number>
 ```
