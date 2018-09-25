@@ -23,7 +23,7 @@
 
 * Run any arbitrary command in a subshell with the desired version of node:
 ```
-nvm exec daisy-ace ace --outdir ~/Documents/OAT/Ace ~/Documents/OAT/9781628925494_ePub.epub
+nvm exec 8.12.0 ace --outdir ~/Documents/OAT/Ace ~/Documents/OAT/9781628925494_ePub.epub
 ```
 * [Using Node Version Manager (NVM) to Manage Multiple Node.js Versions](http://codetheory.in/using-node-version-manager-nvm-to-manage-multiple-node-js-versions/)
 * [Set default node version with NVM](https://eric.blog/2016/08/23/set-default-node-version-with-nvm/)
