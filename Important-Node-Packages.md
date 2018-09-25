@@ -37,3 +37,6 @@ nvm alias default 6.1.0
 * [bash doesn't load node on remote ssh command](https://stackoverflow.com/questions/33357227/bash-doesnt-load-node-on-remote-ssh-command)
 
 11. [@daisy/ace](https://www.npmjs.com/package/@daisy/ace) : Assists with the evaluation of the accessibility of EPUB publications.
+```
+npm i @daisy/ace -g --unsafe-perm=true --allow-root
+```
