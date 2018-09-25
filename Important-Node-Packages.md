@@ -18,3 +18,22 @@
 8. [rate-limiter-flexible](https://www.npmjs.com/package/rate-limiter-flexible) : limits number of actions by key and protects from DDoS and brute force attacks at any scale.
 
 9. [express-session](https://www.npmjs.com/package/express-session)
+
+10. [nvm](https://github.com/creationix/nvm) : Node Version Manager - Simple bash script to manage multiple active node.js versions
+
+* Run any arbitrary command in a subshell with the desired version of node:
+```
+nvm exec daisy-ace ace --outdir ~/Documents/OAT/Ace ~/Documents/OAT/9781628925494_ePub.epub
+```
+* [Using Node Version Manager (NVM) to Manage Multiple Node.js Versions](http://codetheory.in/using-node-version-manager-nvm-to-manage-multiple-node-js-versions/)
+* [Set default node version with NVM](https://eric.blog/2016/08/23/set-default-node-version-with-nvm/)
+```
+nvm alias default 6.1.0
+```
+* [Comprehensive Node Version Manager (NVM) Tutorial](https://www.keycdn.com/blog/node-version-manager/)
+* [Installing Node.js Tutorial: Using nvm](https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-and-ubuntu/)
+* [Node Version Manager install - nvm command not found](https://stackoverflow.com/questions/16904658/node-version-manager-install-nvm-command-not-found)
+* [NVM command works in terminal but not in screen](https://stackoverflow.com/questions/19235196/nvm-command-works-in-terminal-but-not-in-screen)
+* [bash doesn't load node on remote ssh command](https://stackoverflow.com/questions/33357227/bash-doesnt-load-node-on-remote-ssh-command)
+
+11. [@daisy/ace](https://www.npmjs.com/package/@daisy/ace) : Assists with the evaluation of the accessibility of EPUB publications.
