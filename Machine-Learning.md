@@ -16,4 +16,14 @@
   * k-nearest neighbor classification
   * perceptron
 
+* **[Datasets for Natural Language Processing](https://machinelearningmastery.com/datasets-natural-language-processing/) :**
+  * [nlp-datasets](https://github.com/karthikncode/nlp-datasets) : A list of datasets/corpora for NLP tasks, in reverse chronological order.
+  * [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets#natural-language) : A topic-centric list of high-quality open datasets in public domains.
+  * [AwesomeData](https://github.com/awesomedata)
+
+* **[machineleaningmastery.com FAQ](https://machinelearningmastery.com/faq/)**
+
+
+
+
 
