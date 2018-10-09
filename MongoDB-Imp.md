@@ -1,2 +1,2 @@
 1. [Easily Develop Node.js and MongoDB Apps with Mongoose](https://scotch.io/tutorials/using-mongoosejs-in-node-js-and-mongodb-applications)
-2. 
+2. [$[]](https://docs.mongodb.com/manual/reference/operator/update/positional-all/#position-nested-arrays)
