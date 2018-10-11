@@ -19,4 +19,13 @@ In general
 /^(\/path.+|(?!\/path).*)$/
 ```
 
-*
+* [node.js express bodyParser POST limit](https://stackoverflow.com/questions/31967138/node-js-express-bodyparser-post-limit)
+
+  * Defaults to '100kb'. 
+  * Can be increased as :
+```javascript
+app.use(bodyParser.json({limit: '50mb'});
+```
+
+* 
+
