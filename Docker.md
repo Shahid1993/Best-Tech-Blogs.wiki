@@ -61,4 +61,18 @@ Lists changed files within the container using the image id or name.
 
 Armed with this list you can confidently either look in /var/lib/docker or use the nsenter command to join the namespace of the container to read interesting files.
 
-* 
+* [Install node_modules inside Docker container and synchronize them with host](https://stackoverflow.com/questions/51097652/install-node-modules-inside-docker-container-and-synchronize-them-with-host)
+
+* [How to write excellent Dockerfiles](https://rock-it.pl/how-to-write-excellent-dockerfiles/)
+
+* [Dockerizing a Node.js Web Application](https://semaphoreci.com/community/tutorials/dockerizing-a-node-js-web-application)
+
+* [alpine](https://hub.docker.com/_/alpine/) : A minimal Docker image based on Alpine Linux with a complete package index and only 5 MB in size!
+
+* [Installing Chrome inside of your Docker Container](https://discuss.circleci.com/t/installing-chrome-inside-of-your-docker-container/9067)
+```
+# Install Chrome
+RUN wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+RUN dpkg -i google-chrome-stable_current_amd64.deb; apt-get -fy install
+```
+
