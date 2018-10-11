@@ -20,3 +20,5 @@ kill -9 <pid>
 ```
 
 In general, it's better to avoid sending SIGKILL if you can. This is why I tell you to try `kill` before `kill -9`. Just using `kill` sends the gentler SIGTERM. 
+
+* [How to install Chromium web browser in Ubuntu](https://www.simplified.guide/ubuntu/install-chromium-browser)
