@@ -1,2 +1,9 @@
-1. [Easily Develop Node.js and MongoDB Apps with Mongoose](https://scotch.io/tutorials/using-mongoosejs-in-node-js-and-mongodb-applications)
-2. [$[]](https://docs.mongodb.com/manual/reference/operator/update/positional-all/#position-nested-arrays)
+* [Easily Develop Node.js and MongoDB Apps with Mongoose](https://scotch.io/tutorials/using-mongoosejs-in-node-js-and-mongodb-applications)
+
+* [$[]](https://docs.mongodb.com/manual/reference/operator/update/positional-all/#position-nested-arrays)
+
+* [Fast Paging With MongoDB](https://dzone.com/articles/fast-paging-with-mongodb) : 
+ 
+  Use ``find() and limit()`` for large datasets instead of ``skip() and limit()``  
+
+* [7 Simple Speed Solutions for MongoDB](https://www.sitepoint.com/7-simple-speed-solutions-mongodb/)
