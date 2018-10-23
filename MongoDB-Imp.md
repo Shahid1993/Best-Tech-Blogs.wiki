@@ -17,4 +17,8 @@
   });
   ```
 
+* [MongoDB Indexing, Part 1](https://www.sitepoint.com/mongodb-indexing-1/)
+
+* [MongoDB Indexing, Part 2](https://www.sitepoint.com/mongodb-indexing-2/)
+
 * 
