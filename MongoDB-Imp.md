@@ -7,3 +7,14 @@
   Use ``find() and limit()`` for large datasets instead of ``skip() and limit()``  
 
 * [7 Simple Speed Solutions for MongoDB](https://www.sitepoint.com/7-simple-speed-solutions-mongodb/)
+
+* **Full-text search in Mongodb :**  
+  ```
+  db.contact.createIndex({ "$**": "text" });  
+
+  db.contact.find({
+    $text: { $search: "something" }
+  });
+  ```
+
+* 
