@@ -1,0 +1,1 @@
+* **[Better Explained](https://betterexplained.com/)**  : Learn Right, Not Rote
