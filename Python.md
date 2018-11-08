@@ -25,3 +25,12 @@
 
 * [The Python Exception Class Hierarchy](https://airbrake.io/blog/python-exception-handling/class-hierarchy)
 
+* [Manually raising (throwing) an exception in Python](https://stackoverflow.com/questions/2052390/manually-raising-throwing-an-exception-in-python)  
+	In Python3 there are 4 different syntaxes for rasing exceptions:
+
+		1. raise exception 
+		2. raise exception (args) 
+		3. raise
+		4. raise exception (args) from original_exception
+
+* 
