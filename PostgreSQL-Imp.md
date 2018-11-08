@@ -3,4 +3,11 @@
   SELECT prosrc FROM pg_proc WHERE proname = 'functionname';
   ```
 
-*
+* [PostgreSQL LIKE](http://www.postgresqltutorial.com/postgresql-like/)  
+
+  PostgreSQL also provides some operators that act like the LIKE, NOT LIKE, ILIKE and NOT ILIKE operator as shown below:
+
+  * ~~ is equivalent to LIKE
+  * ~~* is equivalent to ILIKE
+  * !~~ is equivalent to NOT LIKE
+  * !~~* is equivalent to NOT ILIKE
