@@ -34,3 +34,5 @@
 		4. raise exception (args) from original_exception
 
 * [socket — Low-level networking interface](https://docs.python.org/3.0/library/socket.html#module-socket)
+
+* [How to send emails using Python](https://medium.freecodecamp.org/send-emails-using-code-4fcea9df63f)
