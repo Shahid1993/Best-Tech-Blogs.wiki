@@ -38,3 +38,19 @@
 * [How to send emails using Python](https://medium.freecodecamp.org/send-emails-using-code-4fcea9df63f)
 
 * [queue](https://docs.python.org/3/library/queue.html) — A synchronized queue class
+
+* [xml.sax](https://docs.python.org/3/library/xml.sax.html) — Support for SAX2 parsers
+
+* [xml.dom](https://docs.python.org/3/library/xml.dom.html) — The Document Object Model API
+
+* [Python - Regular Expressions](https://www.tutorialspoint.com/python/python_reg_expressions.htm)
+
+* [Python - CGI Programming](https://www.tutorialspoint.com/python/python_cgi_programming.htm)
+
+* [Python - MySQL Database Access](https://www.tutorialspoint.com/python/python_database_access.htm)
+
+* [Python - GUI Programming (Tkinter)](https://www.tutorialspoint.com/python/python_gui_programming.htm)
+
+* [Python - Extension Programming with C](https://www.tutorialspoint.com/python/python_further_extensions.htm)
+
+* 
