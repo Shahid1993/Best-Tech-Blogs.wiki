@@ -27,5 +27,12 @@ In general
 app.use(bodyParser.json({limit: '50mb'});
 ```
 
-* 
+* [How to kill a nodejs process in Linux?](https://stackoverflow.com/questions/31649267/how-to-kill-a-nodejs-process-in-linux)  
+  ```
+  killall node  
+  ```    
+
+  In order to kill use: `killall -9 /usr/bin/node`  
+  To reload use: `killall -12 /usr/bin/node`
+
 
