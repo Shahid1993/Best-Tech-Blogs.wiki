@@ -33,3 +33,17 @@
   If you only had one directive or the other, the above query would require you to pass in two variables (`isCat` and `isNotCat`).
 
 * [Realtime GraphQL UI Updates in React with Apollo.](https://scotch.io/tutorials/realtime-graphql-ui-updates-in-react-with-apollo)
+
+* [A Practical GraphQL Getting Started Guide with Node.js](https://scotch.io/tutorials/a-practical-graphql-getting-started-guide-with-nodejs)
+
+* [How to set up a GraphQL Server using Node.js, Express & MongoDB](https://medium.freecodecamp.org/how-to-set-up-a-graphql-server-using-node-js-express-mongodb-52421b73f474)
+
+* [GraphQL vs. REST - A GraphQL Tutorial](https://www.toptal.com/api-development/graphql-vs-rest-tutorial)  
+
+  Modern applications generally use several different services, which expose several APIs. We could actually think of GraphQL as a gateway or a wrapper to all these services. All clients would hit the GraphQL endpoint, and this endpoint would hit the database layer, an external service like ElasticSearch or Sendgrid, or other REST endpoints
+
+* [GraphQL server for enterprise development](https://medium.com/@tomyitav/graphql-server-for-enterprise-development-675d2ff2d0ed)
+
+* [Full-stack React + GraphQL Tutorial](https://blog.apollographql.com/full-stack-react-graphql-tutorial-582ac8d24e3b)
+
+* 
