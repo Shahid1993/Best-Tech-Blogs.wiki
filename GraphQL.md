@@ -1,3 +1,5 @@
+* [Top Online Video Tutorials To Learn GraphQL](https://medium.com/quick-code/top-online-video-tutorials-to-learn-graphql-458056e3b583)
+
 * [GraphQL](https://graphql.org/) : A query language for your API
 
 * [HOW TO GRAPHQL](https://www.howtographql.com/) : The Fullstack Tutorial for GraphQL
@@ -45,5 +47,33 @@
 * [GraphQL server for enterprise development](https://medium.com/@tomyitav/graphql-server-for-enterprise-development-675d2ff2d0ed)
 
 * [Full-stack React + GraphQL Tutorial](https://blog.apollographql.com/full-stack-react-graphql-tutorial-582ac8d24e3b)
+
+* [GraphQL vs REST: Overview](https://philsturgeon.uk/api/2017/01/24/graphql-vs-rest-overview/)  
+	REST is an architectural concept for network-based software, has no official set of tools, has no specification, doesn't care if you use HTTP, AMQP, etc., and is designed to decouple an API from the client. The focus is on making APIs last for decades, instead of optimizing for performance.
+
+	GraphQL is a query language, specification, and collection of tools, designed to operate over a single endpoint via HTTP, optimizing for performance and flexibility.
+
+	You can only speak to GraphQL in terms of fields
+	A REST API can do anything, not just send fields backwards and forwards - even if that is how REST is often used.
+
+	Although GraphQL and REST can (and should) version via evolution just as easily, GraphQL really helps API developers out when it comes to deprecations.
+
+	GraphQL is always the smallest possible request, whilst REST generally defaults to the fullest.
+
+	REST over HTTP uses a whole pile of HTTP conventions that make existing HTTP clients, HTTP cache proxies, etc., all work easily to benefit both API clients and API servers, but with GraphQL… tough. Reorganize your data stores, use a bunch of Redis, and hope clients are caching too.
+
+	The more customisation an endpoint-based API adds to the request, the fewer cache hits are likely at a network caching level, making the REST/HTTP approach less rewarding, and forcing you down the route of the application caching and database reorganisation that GraphQL forces anyway.If your API is highly customizable, it's another ticked box for considering GraphQL.
+
+	GraphQL Removes "Include vs Endpoint" Indecision  
+
+* [GraphQL vs REST: Caching](https://philsturgeon.uk/api/2017/01/26/graphql-vs-rest-caching/)
+
+* [You Might Not Need GraphQL](https://philsturgeon.uk/api/2017/04/18/you-might-not-need-graphql/)
+
+* [Representing State in REST and GraphQL](https://philsturgeon.uk/api/2017/06/19/representing-state-in-rest-and-graphql/)
+
+* [How to build a full GraphQL server with Node.js](https://medium.freecodecamp.org/graphql-zero-to-production-a7c4f786a57b)  
+
+* [GraphQL Documentation](https://facebook.github.io/graphql/June2018/#sec-Language.Directives) - June 2018 Edition
 
 * 
