@@ -1,3 +1,6 @@
+* [Check GZIP compression](https://checkgzipcompression.com/)  
+  GZIP compression can be enabled for your website and saves at least 50% of your bandwidth usage. With this tool you can check if your web server is sending the correct GZIP enabled header. Enter your website URL below and we’ll test if the web server sends the GZIP command to your clients!
+
 * [https://www.kdnuggets.com/](https://www.kdnuggets.com/)
 
 * [https://www.kaggle.com/](https://www.kaggle.com/) : place to do data science projects
