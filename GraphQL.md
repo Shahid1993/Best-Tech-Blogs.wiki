@@ -2,6 +2,8 @@
 
 * [GraphQL](https://graphql.org/) : A query language for your API
 
+* [Learn GraphQL: _graphql.rog_](https://graphql.org/learn/)
+
 * [HOW TO GRAPHQL](https://www.howtographql.com/) : The Fullstack Tutorial for GraphQL
 
 * [How to set up a GraphQL Server using Node.js, Express & MongoDB](https://medium.freecodecamp.org/how-to-set-up-a-graphql-server-using-node-js-express-mongodb-52421b73f474)
@@ -75,5 +77,14 @@
 * [How to build a full GraphQL server with Node.js](https://medium.freecodecamp.org/graphql-zero-to-production-a7c4f786a57b)  
 
 * [GraphQL Documentation](https://facebook.github.io/graphql/June2018/#sec-Language.Directives) - June 2018 Edition
+
+* [GraphQL Directives](https://medium.com/open-graphql/graphql-directives-3dec6106c384)  
+  `@skip` always has higher precedence than `@include`.
+
+* [Open GraphQL - _Blogs on Medium_](https://medium.com/open-graphql)
+
+* [Introduction to GraphQL - _Spring Example_](https://www.baeldung.com/graphql)
+
+* [Introduction to GraphQL: _developer.github.com_](https://developer.github.com/v4/guides/intro-to-graphql/#discovering-the-graphql-api)
 
 * 
