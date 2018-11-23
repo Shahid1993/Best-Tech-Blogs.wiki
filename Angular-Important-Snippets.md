@@ -61,3 +61,5 @@ app.config(function(IdleProvider, KeepaliveProvider) {
 	    $translateProvider.useSanitizeValueStrategy('escape');
 	});
 ``` 
+
+* [AngularJS - ng-disabled not working for Anchor tag](https://stackoverflow.com/questions/30479105/angularjs-ng-disabled-not-working-for-anchor-tag)
