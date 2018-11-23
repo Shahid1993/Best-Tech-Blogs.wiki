@@ -11,3 +11,9 @@
   * ~~* is equivalent to ILIKE
   * !~~ is equivalent to NOT LIKE
   * !~~* is equivalent to NOT ILIKE
+
+* [Adding Column to Table with default value](https://stackoverflow.com/questions/11938621/postgresql-add-boolean-column-to-table-set-default) :   
+  ```sql
+  ALTER TABLE users
+    ADD COLUMN "priv_user" BOOLEAN NOT NULL DEFAULT FALSE;
+  ```
