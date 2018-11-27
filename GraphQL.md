@@ -87,4 +87,10 @@
 
 * [Introduction to GraphQL: _developer.github.com_](https://developer.github.com/v4/guides/intro-to-graphql/#discovering-the-graphql-api)
 
-* [Spring Boot + GraphQL + MongoDB](https://medium.com/oril/spring-boot-graphql-mongodb-8733002b728a)
+* [Spring Boot + GraphQL + MongoDB](https://medium.com/oril/spring-boot-graphql-mongodb-8733002b728a)   
+
+* [Building a GraphQL Server with Spring Boot](https://www.pluralsight.com/guides/building-a-graphql-server-with-spring-boot)
+
+* [Getting Started with GraphQL and Spring Boot](https://www.baeldung.com/spring-graphql)
+
+* 
