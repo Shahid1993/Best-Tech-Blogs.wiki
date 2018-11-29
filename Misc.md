@@ -12,4 +12,4 @@
 
 * [Single Sign-On (SSO) Explained](https://www.sitepoint.com/single-sign-on-explained/)
 
-* 
+* [MyScript](https://developer.myscript.com/) : Cross-platform handwriting recognition and Interactive Ink APIs
