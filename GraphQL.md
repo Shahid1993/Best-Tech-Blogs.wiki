@@ -99,4 +99,12 @@
 
 * [4 simple ways to call a GraphQL API](https://blog.apollographql.com/4-simple-ways-to-call-a-graphql-api-a6807bcdb355)
 
-* 
+* **[Multiple fields in mutations](https://graphql.github.io/learn/queries/)** :  
+ 
+  A mutation can contain multiple fields, just like a query. There's one important distinction between queries and mutations, other than the name:  
+
+  **While query fields are executed in parallel, mutation fields run in series, one after the other.** 
+ 
+  This means that if we send two incrementCredits mutations in one request, the first is guaranteed to finish before the second begins, ensuring that we don't end up with a race condition with ourselves.  
+
+*  
