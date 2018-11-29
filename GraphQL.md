@@ -93,4 +93,10 @@
 
 * [Getting Started with GraphQL and Spring Boot](https://www.baeldung.com/spring-graphql)
 
+* [How to pass query with variables to graphql function directly?](https://github.com/graphql/graphql-js/issues/1043)
+
+* [How can I send a GraphQL AJAX query with a variable?](https://stackoverflow.com/questions/45516743/how-can-i-send-a-graphql-ajax-query-with-a-variable)
+
+* [4 simple ways to call a GraphQL API](https://blog.apollographql.com/4-simple-ways-to-call-a-graphql-api-a6807bcdb355)
+
 * 
