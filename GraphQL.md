@@ -105,6 +105,21 @@
 
   **While query fields are executed in parallel, mutation fields run in series, one after the other.** 
  
-  This means that if we send two incrementCredits mutations in one request, the first is guaranteed to finish before the second begins, ensuring that we don't end up with a race condition with ourselves.  
+  This means that if we send two `incrementCredits` mutations in one request, the first is guaranteed to finish before the second begins, ensuring that we don't end up with a race condition with ourselves.  
 
-*  
+* [Inline Fragments](https://graphql.github.io/learn/queries/#inline-fragments) 
+  
+   If you are querying a field that returns an interface or a union type, you will need to use inline fragments to access data on the underlying concrete type.
+
+* [How to query your schema with GraphQL fragments](https://medium.com/graphql-mastery/graphql-fragments-and-how-to-use-them-8ee30b44f59e)  
+
+* [Meta Fields](https://graphql.github.io/learn/queries/#meta-fields) : e.g., __typename
+
+
+
+* **[Schemas & Types](https://graphql.github.io/learn/schema/) :**  
+  
+  * [Type system](https://graphql.github.io/learn/schema/#type-system)  
+    Every GraphQL service defines a set of types which completely describe the set of possible data you can query on that service. Then, when queries come in, they are validated and executed against that schema.  
+
+  * 
