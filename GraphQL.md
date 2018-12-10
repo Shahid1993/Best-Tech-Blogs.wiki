@@ -10,6 +10,16 @@
 
 * [GraphQL is designed to be as simple as possible so it doesn't support constructions from programming languages, e.g. comparations.](https://github.com/facebook/graphql/issues/414)
 
+* [How to get your GraphQL Java server up and running in no time](https://medium.freecodecamp.org/graphql-java-development-stack-in-production-21f402c4c37a)
+
+* [Introduction to GraphQL: baeldung](https://www.baeldung.com/graphql)
+
+* [GraphQL Java - Spring Boot Example](https://codenotfound.com/graphql-java-spring-boot-example.html)
+
+* [GraphQL Tour: Variables](https://medium.com/the-graphqlhub/graphql-tour-variables-58c6abd10f56)
+
+* [Building a GraphQL Server with Spring Boot](https://www.pluralsight.com/guides/building-a-graphql-server-with-spring-boot)
+
 * [Difference between include and skip directives](https://stackoverflow.com/questions/52987112/how-can-we-differentiate-between-include-and-skip-directives-in-graphql)  
   According to the spec, there is no real difference -- both directives can be used to prevent a field from being resolved. Under the hood, the only difference is that if both `skip` and `include` exist on a field, the `skip` logic will be evaluated first (i.e. if `skip` is true, the field will always be omitted regardless of the value of `include`).  
   There is no preference between the two. Having both directives allows you to reuse the same variable for both cases where you want to include or exclude different fields. It also makes queries easier to read and reason about.  
