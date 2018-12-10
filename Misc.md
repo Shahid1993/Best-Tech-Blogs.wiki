@@ -13,3 +13,11 @@
 * [Single Sign-On (SSO) Explained](https://www.sitepoint.com/single-sign-on-explained/)
 
 * [MyScript](https://developer.myscript.com/) : Cross-platform handwriting recognition and Interactive Ink APIs
+
+* [MathML Cloud](https://mathmlcloud.org/#/) : MathML Cloud is an open source tool that makes it faster, easier, and cheaper for traditional publishing houses and authoring platform providers to create math content that is accessible to all readers.   
+
+* [MathPix](https://mathpix.com/) : Convert images to LaTeX  
+  
+  Take a screenshot of math and paste the LaTeX into your editor, all with a single keyboard shortcut.
+
+* 
