@@ -21,3 +21,10 @@
   Take a screenshot of math and paste the LaTeX into your editor, all with a single keyboard shortcut.
 
 * [Image-to-Markup Generation with Coarse-to-Fine Attention](http://lstm.seas.harvard.edu/latex/)
+
+* [OpenNMT-py](http://opennmt.net/OpenNMT-py/index.html)  
+  [Repo](https://github.com/Shahid1993/OpenNMT)
+
+* [TensorFlow.js](https://js.tensorflow.org/) : A JavaScript library for training and deploying ML models in the browser and on Node.js   
+
+* 
