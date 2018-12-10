@@ -1,3 +1,5 @@
+* [How To Install the Anaconda Python Distribution on Ubuntu 16.04](https://www.rosehosting.com/blog/how-to-install-the-anaconda-python-distribution-on-ubuntu-16-04/)
+
 * [what exactly the python's file.flush() is doing?](https://stackoverflow.com/questions/7127075/what-exactly-the-pythons-file-flush-is-doing)
 
 	There's typically two levels of buffering involved:
