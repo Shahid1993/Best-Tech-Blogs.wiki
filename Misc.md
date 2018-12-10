@@ -20,4 +20,4 @@
   
   Take a screenshot of math and paste the LaTeX into your editor, all with a single keyboard shortcut.
 
-* 
+* [Image-to-Markup Generation with Coarse-to-Fine Attention](http://lstm.seas.harvard.edu/latex/)
