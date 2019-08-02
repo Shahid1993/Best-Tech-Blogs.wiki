@@ -215,7 +215,7 @@ var xsrfCookieToken = function(req, res, next) {
 /** To Protect against CSRF Attacks - END */
 ```
 
-**8. [Restrict access to Node.js-based HTTP server by IP address](https://stackoverflow.com/questions/12349251/restrict-access-to-node-js-based-http-server-by-ip-address)
+**8. [Restrict access to Node.js-based HTTP server by IP address](https://stackoverflow.com/questions/12349251/restrict-access-to-node-js-based-http-server-by-ip-address)**
 ```js
 var http = require('http');
 http.createServer(function (req, res)
